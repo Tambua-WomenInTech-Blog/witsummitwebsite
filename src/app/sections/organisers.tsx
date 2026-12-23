@@ -56,7 +56,7 @@ const defaultOrganizers: Organizer[] = [
 
   {
     name: "Tabitha Kavyuu",
-    title: "Senior Community Manager - AltSchool Africa",
+    title: "Community Lead | Customer Success Manager",
 
     image: "/speakers/tabitha.jpg",
   },
